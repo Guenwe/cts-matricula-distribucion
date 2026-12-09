@@ -1,15 +1,15 @@
 {
-  "version": "23.0.1",
-  "notes": "Primera actualización firmada de laboratorio CTS.",
-  "pub_date": "2026-12-09T05:41:02.256Z",
+  "version": "23.0.2",
+  "notes": "Canal permanente de actualizaciones y confirmacion de instalacion CTS.",
+  "pub_date": "2026-12-09T05:51:09.063Z",
   "platforms": {
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUTFd6QVdzOThwa0hURnNvRjkrSGx4Y1JsUFl2OUFsU1RoYStOZTdkdFBUSWNnbXZYa0Njd0RRaGZwdlV2MkYzUGpDRXZ3MnVYaW80amJqODN4OXppZndaSFRlNUVhYXc0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2Nzk0ODI5CWZpbGU6Q1RTIE1hdHLDrWN1bGEgTGFib3JhdG9yaW8uYXBwLnRhci5negl2ZXJzaW9uOjIzLjAuMQpOQW93VFZJSUlvSHljY0tJTTV6bk1uRm14QWx0cTh1T1FnMENlQ2tMaG9jbFM2cHR6WEtiUDF6YyszRlVVSTNlSzdYaUs0UkpxZ0puQlEwc3h0WmpBUT09Cg==",
-      "url": "https://github.com/Guenwe/cts-matricula-distribucion/releases/download/laboratorio-23.0.1/CTS-Matricula-Laboratorio-macos-universal.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUTFd6QVdzOThwa0Q1Um1lbGxCbGpGaGMyZmpYbFRaUVY2MFZ2WkV5cDN2aC9oQURxUlB0WENuK1NmSko1bTVWbkpqVHRkNjlWZXJwNzdpZzJ4dWR5TStpOEJOd0RSaXdVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2Nzk1NDMxCWZpbGU6Q1RTIE1hdHLDrWN1bGEgTGFib3JhdG9yaW8uYXBwLnRhci5negl2ZXJzaW9uOjIzLjAuMgphMEtma0RRckZDTnJyMkdsOWZBSUxFcEM2TDM3UWsrSnN2UXNqZ1N0REY1elZ4WHBvNjV3ak13R3NuZi9VQ2ZVREtrV3R3VlhBV29pTmJPUnBNaEFCQT09Cg==",
+      "url": "https://github.com/Guenwe/cts-matricula-distribucion/releases/download/laboratorio-23.0.2/CTS-Matricula-Laboratorio-macos-universal.tar.gz"
     },
     "darwin-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUTFd6QVdzOThwa0hURnNvRjkrSGx4Y1JsUFl2OUFsU1RoYStOZTdkdFBUSWNnbXZYa0Njd0RRaGZwdlV2MkYzUGpDRXZ3MnVYaW80amJqODN4OXppZndaSFRlNUVhYXc0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2Nzk0ODI5CWZpbGU6Q1RTIE1hdHLDrWN1bGEgTGFib3JhdG9yaW8uYXBwLnRhci5negl2ZXJzaW9uOjIzLjAuMQpOQW93VFZJSUlvSHljY0tJTTV6bk1uRm14QWx0cTh1T1FnMENlQ2tMaG9jbFM2cHR6WEtiUDF6YyszRlVVSTNlSzdYaUs0UkpxZ0puQlEwc3h0WmpBUT09Cg==",
-      "url": "https://github.com/Guenwe/cts-matricula-distribucion/releases/download/laboratorio-23.0.1/CTS-Matricula-Laboratorio-macos-universal.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUTFd6QVdzOThwa0Q1Um1lbGxCbGpGaGMyZmpYbFRaUVY2MFZ2WkV5cDN2aC9oQURxUlB0WENuK1NmSko1bTVWbkpqVHRkNjlWZXJwNzdpZzJ4dWR5TStpOEJOd0RSaXdVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2Nzk1NDMxCWZpbGU6Q1RTIE1hdHLDrWN1bGEgTGFib3JhdG9yaW8uYXBwLnRhci5negl2ZXJzaW9uOjIzLjAuMgphMEtma0RRckZDTnJyMkdsOWZBSUxFcEM2TDM3UWsrSnN2UXNqZ1N0REY1elZ4WHBvNjV3ak13R3NuZi9VQ2ZVREtrV3R3VlhBV29pTmJPUnBNaEFCQT09Cg==",
+      "url": "https://github.com/Guenwe/cts-matricula-distribucion/releases/download/laboratorio-23.0.2/CTS-Matricula-Laboratorio-macos-universal.tar.gz"
     }
   }
 }
